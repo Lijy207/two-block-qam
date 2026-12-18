@@ -1,0 +1,5 @@
+# Preserve the fingerprinted gate tapes and scientific inputs on every platform.
+* -text
+*.gz binary
+*.npz binary
+*.zip binary
