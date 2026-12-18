@@ -1,0 +1,447 @@
+{
+  "phase": {
+    "basis_branches": 8256,
+    "output_columns": 6,
+    "output_bit_errors": 0,
+    "sign_errors": 0,
+    "uncompute_restored": true,
+    "outputs_sha256": "9ffb032f4ce0409032e913d24b29f6d22e08a6eb97a3aaebabdafbf3a4c5d10f"
+  },
+  "total_ratings": 69664,
+  "splits": [
+    {
+      "dataset": "MovieLens 100K",
+      "split": "original",
+      "training_input_sha256": "d45827a3e1915a77ea5f76141bdc82e8787c48d83ff3f299858d8ca5a958bb12",
+      "validation_input_sha256": "7a34ef6c921c3cab7bb6f02893cbfa4f2bcf67e4b6a3a6e4eb7bd903cd8915e1",
+      "target_sha256": "05d3758a00be6a5bbd10dae4d1c256f6539e7ba446654ee08f05aae8e2c42d78",
+      "n_users": 943,
+      "n_items": 1639,
+      "seed": 2026131103,
+      "n_train": 72000,
+      "n_validation": 7978,
+      "n_test": 19963,
+      "rank_config": [
+        5,
+        10,
+        29
+      ],
+      "spectral_config": [
+        12,
+        80,
+        1,
+        3,
+        3
+      ],
+      "scale_config": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "q16_output_sha256": "55a0b31ea4c1dc097def8f5c3c40abd6f8b598d04b6cdd62eff0421d12cda7ca"
+    },
+    {
+      "dataset": "MovieLens 100K",
+      "split": "new",
+      "training_input_sha256": "99fe400fc70ef49d3d13a4027cb75f1e74668e83fa5ec11714b84d867cbed204",
+      "validation_input_sha256": "e34a7a52e44032c70acd930cba2fcd3d0b99347226c1ad973a0472eb06558f46",
+      "target_sha256": "f90515061e7ffacbbc86ea6185f3d62ac8d685259a76f77b2a7d41b5b3c6a2c6",
+      "n_users": 943,
+      "n_items": 1618,
+      "seed": 2026131103,
+      "n_train": 64000,
+      "n_validation": 7974,
+      "n_test": 7974,
+      "rank_config": [
+        5,
+        10,
+        28
+      ],
+      "spectral_config": [
+        12,
+        80,
+        1,
+        3,
+        3
+      ],
+      "scale_config": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "q16_output_sha256": "6a2503e7902d963beceb6014698fc688d530891793c32c4cd043e97b549de8b6"
+    },
+    {
+      "dataset": "MovieLens 100K",
+      "split": "confirmation",
+      "training_input_sha256": "199500ae7adfb6ddc38bcaac41474e0a06675fb7470343ccaf50a1fd031d0df5",
+      "validation_input_sha256": "a39c7b9b6191bfe739aa13707cf5c75fde374ae9039e9bb93b83ef7afd3c0a83",
+      "target_sha256": "e0ac6028a75592c968e363b2c52ccdcb35853a3b95ba3f87d18a623fe232f7c4",
+      "n_users": 943,
+      "n_items": 1637,
+      "seed": 2026131103,
+      "n_train": 64000,
+      "n_validation": 7981,
+      "n_test": 7992,
+      "rank_config": [
+        1,
+        10,
+        30
+      ],
+      "spectral_config": [
+        12,
+        80,
+        1,
+        3,
+        3
+      ],
+      "scale_config": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "q16_output_sha256": "a53ed29560c2c9939ec25da9f7e15ec0767dea40a669bfb739e8dd00870c45d1"
+    },
+    {
+      "dataset": "MovieLens 100K",
+      "split": "independent",
+      "training_input_sha256": "1179a392668b7c01b94cefcb8ca2dffca0ff3a6910edc979e76117966350270a",
+      "validation_input_sha256": "6525185a89a6a050b77345f223cb315f3426d638e2bf707e09a9a99977392186",
+      "target_sha256": "636613462cb48b2d7e44a9f280f7c1064fbe2fa2a3cfc28ec01656d4d7c64f0f",
+      "n_users": 943,
+      "n_items": 1618,
+      "seed": 2026131103,
+      "n_train": 64000,
+      "n_validation": 7975,
+      "n_test": 7978,
+      "rank_config": [
+        5,
+        10,
+        31
+      ],
+      "spectral_config": [
+        12,
+        80,
+        1,
+        3,
+        3
+      ],
+      "scale_config": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "q16_output_sha256": "c0bbad878ebc5acdce8405644f702a1fae1db38bae137cbf5d880a28dca682ff"
+    },
+    {
+      "dataset": "MovieLens 100K",
+      "split": "fifth",
+      "training_input_sha256": "a945564ce2342926d60ac84f2ff65a53092d9e89dd2dda57b1521ec5710dca50",
+      "validation_input_sha256": "080af813c74cc22aee12f391614f78853aaa796175d673b3cbf313ca6b788977",
+      "target_sha256": "043f0a89c03795b09dc6c5dd75d5448186480ce952e0a79ecea941bd2953b56c",
+      "n_users": 943,
+      "n_items": 1636,
+      "seed": 2026131103,
+      "n_train": 64000,
+      "n_validation": 7985,
+      "n_test": 7990,
+      "rank_config": [
+        1,
+        10,
+        28
+      ],
+      "spectral_config": [
+        12,
+        80,
+        1,
+        3,
+        3
+      ],
+      "scale_config": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "q16_output_sha256": "b055ed5ca1218cda6cf9d43ffce85b84fb06e7ff004be19d913c1450f4a3e833"
+    },
+    {
+      "dataset": "FilmTrust",
+      "split": "original",
+      "training_input_sha256": "1d7c4591507727da3aa30f45dc672ad393e9a668b6536776cea035f3381794ad",
+      "validation_input_sha256": "d8450ac7c9f37a4d1f92ac496971f96dff56489776c44dff8d5d1b8d3f5c616d",
+      "target_sha256": "f882321155e7e8beebd09f41962474a012e31b2f4ab99a9425ed37c4fd3eef57",
+      "n_users": 1480,
+      "n_items": 1831,
+      "seed": 2026231103,
+      "n_train": 25557,
+      "n_validation": 2747,
+      "n_test": 6870,
+      "rank_config": [
+        5,
+        10,
+        24
+      ],
+      "spectral_config": [
+        12,
+        80,
+        1,
+        2,
+        2
+      ],
+      "scale_config": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "q16_output_sha256": "a60131811c1423bb89e88c0c7076c754f1f27edcd5307823ffeaa1c5ee880aaa"
+    },
+    {
+      "dataset": "FilmTrust",
+      "split": "new",
+      "training_input_sha256": "c4dc2ea2fa061c64e19dd3ae6d58e339702d94a65fee08273512446c6c0b2bab",
+      "validation_input_sha256": "fa753e982595dea4e84e8abe8a676f155c4343da0265796ff4cb562b7281c2d0",
+      "target_sha256": "91ea4e37efaf895839a0065d0de17ca1508df093d44b4ed85522c50ba5ada28e",
+      "n_users": 1466,
+      "n_items": 1727,
+      "seed": 2026231103,
+      "n_train": 22716,
+      "n_validation": 2717,
+      "n_test": 2725,
+      "rank_config": [
+        1,
+        10,
+        18
+      ],
+      "spectral_config": [
+        4,
+        80,
+        1,
+        4,
+        1
+      ],
+      "scale_config": [
+        2,
+        0,
+        2,
+        3
+      ],
+      "q16_output_sha256": "55f2950d60ff0a430dbf39f0afc8f214dd72376b13401362fd7a317f0bcd77ee"
+    },
+    {
+      "dataset": "FilmTrust",
+      "split": "confirmation",
+      "training_input_sha256": "28684aba65c88f8a913bf7bbf34860f4699df801656382e5943a3810c2703277",
+      "validation_input_sha256": "05843b919f66920f597daadb252820ebc84513d3a8ba17ceb8707478f96c91ad",
+      "target_sha256": "fc06fd7cd1c0c48fba8ff2c1837e540d3770a74e14d649592fdf08af999d6a9d",
+      "n_users": 1465,
+      "n_items": 1740,
+      "seed": 2026231103,
+      "n_train": 22718,
+      "n_validation": 2727,
+      "n_test": 2734,
+      "rank_config": [
+        5,
+        10,
+        25
+      ],
+      "spectral_config": [
+        4,
+        80,
+        1,
+        4,
+        1
+      ],
+      "scale_config": [
+        2,
+        1,
+        1,
+        3
+      ],
+      "q16_output_sha256": "cf8535b7c369e21871fd8964a5b9abafc9459e91211c1f8866882cfa53d2f956"
+    },
+    {
+      "dataset": "FilmTrust",
+      "split": "independent",
+      "training_input_sha256": "c57fdf9e85c15f2a77a64260f2ffb2943c8a9fb5568a02cda8e43193a63a4b37",
+      "validation_input_sha256": "52dffe5fec615cc9647ee8da761731fda973a160b55b54127996581a3f56bb4d",
+      "target_sha256": "20ecae0672bcd6f8b0c932cf61d2bf8446c822d529a5a1d0b9c480a8f7f8ec46",
+      "n_users": 1453,
+      "n_items": 1756,
+      "seed": 2026231103,
+      "n_train": 22718,
+      "n_validation": 2738,
+      "n_test": 2720,
+      "rank_config": [
+        1,
+        10,
+        17
+      ],
+      "spectral_config": [
+        12,
+        5,
+        0,
+        0,
+        1
+      ],
+      "scale_config": [
+        2,
+        2,
+        0,
+        3
+      ],
+      "q16_output_sha256": "23d61f286f7568e7913461b7c49f21ca3640d643be29acd1ee38a3a5259351d1"
+    },
+    {
+      "dataset": "FilmTrust",
+      "split": "fifth",
+      "training_input_sha256": "0f28dd7f1f73833cad6613938e525103ac12197ff04733e718e871c55cc45932",
+      "validation_input_sha256": "ad20b018549277791ef48cef8e99a2555e2bbea18d51a28d31cdf9b3cd002ceb",
+      "target_sha256": "e9c3f2cda89402cd6665f537fa6c95e819dc3614b0700a73879c5ddc7ed5a356",
+      "n_users": 1456,
+      "n_items": 1741,
+      "seed": 2026231103,
+      "n_train": 22718,
+      "n_validation": 2720,
+      "n_test": 2718,
+      "rank_config": [
+        5,
+        10,
+        21
+      ],
+      "spectral_config": [
+        4,
+        80,
+        1,
+        2,
+        2
+      ],
+      "scale_config": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "q16_output_sha256": "26a94550c80c3ec950eee98665782f8a3ec84df3873d982e7f6a0db33bf164a9"
+    }
+  ],
+  "provided_inputs": {
+    "filmtrust.zip": "de4a55cb4ae26f663d88e9ad1ba1fae2d0d6d7a7499e37dc5245bab470c2d13c",
+    "ml-100k.zip": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+    "phase_inputs.npz": "b9f8b41cd328e04e1b6fe11bf9c402e4e1ae0365c6cd95891155ca5b35cb6deb"
+  },
+  "gate_tapes": {
+    "rating_fusion.qasm.gz": "f811d32c6cca778ed25ab553364b537876d93777cb782463e8022ca126812e22",
+    "shared_phase.qasm.gz": "81f26b6028ff7de0aab303cb1c49f7672f78a6b39b13e220df4afdb796392bba",
+    "independent_phase.qasm.gz": "fd143fcbbeb6674e2fbd506d1ee67de5f09c20342391d54b8179daba25417b91"
+  },
+  "published_phase_examples": [
+    {
+      "data": "synthetic",
+      "case": "synth:0",
+      "labels": [
+        0,
+        3
+      ],
+      "ablation": "clean",
+      "expected_relative_phase_pi": 1,
+      "joint_fidelity": 1.0,
+      "work_zero": 1.0,
+      "visibility": 1.0,
+      "phase_error_rad": 0.0,
+      "input_row": 0
+    },
+    {
+      "data": "synthetic",
+      "case": "synth:0",
+      "labels": [
+        0,
+        3
+      ],
+      "ablation": "dephased",
+      "expected_relative_phase_pi": 1,
+      "joint_fidelity": 0.5,
+      "work_zero": 1.0,
+      "visibility": 0.0,
+      "phase_error_rad": null,
+      "input_row": 0
+    },
+    {
+      "data": "synthetic",
+      "case": "synth:0",
+      "labels": [
+        0,
+        3
+      ],
+      "ablation": "skip_inverse",
+      "expected_relative_phase_pi": 1,
+      "joint_fidelity": 0.25,
+      "work_zero": 0.5,
+      "visibility": 0.0,
+      "phase_error_rad": null,
+      "input_row": 0
+    },
+    {
+      "data": "MovieLens100K",
+      "case": "u1.test:10127",
+      "labels": [
+        0,
+        4
+      ],
+      "ablation": "clean",
+      "expected_relative_phase_pi": 1,
+      "joint_fidelity": 1.0,
+      "work_zero": 1.0,
+      "visibility": 1.0,
+      "phase_error_rad": 0.0,
+      "input_row": 32
+    },
+    {
+      "data": "MovieLens100K",
+      "case": "u1.test:10127",
+      "labels": [
+        0,
+        4
+      ],
+      "ablation": "dephased",
+      "expected_relative_phase_pi": 1,
+      "joint_fidelity": 0.5,
+      "work_zero": 1.0,
+      "visibility": 0.0,
+      "phase_error_rad": null,
+      "input_row": 32
+    },
+    {
+      "data": "MovieLens100K",
+      "case": "u1.test:10127",
+      "labels": [
+        0,
+        4
+      ],
+      "ablation": "skip_inverse",
+      "expected_relative_phase_pi": 1,
+      "joint_fidelity": 0.0,
+      "work_zero": 0.0,
+      "visibility": 0.0,
+      "phase_error_rad": null,
+      "input_row": 32
+    }
+  ],
+  "phase_resources": {
+    "shared_phase": {
+      "gates": 21780,
+      "depth": 1626,
+      "qubits": 992
+    },
+    "independent_phase": {
+      "gates": 135872,
+      "depth": 10744,
+      "qubits": 994
+    }
+  }
+}

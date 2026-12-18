@@ -1,0 +1,20 @@
+{
+  "software_version": "1.1.0",
+  "manuscript": "Programmable quantum alternating minimization circuits for multiple learning objectives",
+  "manuscript_files_sha256": {
+    "PQAM20261216.tex": "3dffde0db30f921762b76cc8eba4188555bbf7a6077eb152be21962f4d0cfc11",
+    "SupplementaryInformation.tex": "e92410e273a33d1763be434c0d486588a501b2d60a79d5df8fd6c4aa95525b63"
+  },
+  "parent_release_sha256": "fc7e58767ad0be81d7a0651b73c6d786995ff3e10e926eb008f6855984ec78fc",
+  "source_archive_sha256": "cec3b6f98f7dbf98586d33343376da4d170f7167c4a7f7211c1be3cbca001c11",
+  "scope": {
+    "Table 1": "Frozen panel inputs, reversible circuit recompilation and replay, six independently evaluated controls with the original seeds.",
+    "Figure 2": "Compiler settings and reference gate tapes for the six shared circuits and four fixed-slot circuits. The independent and full-catalog controls are recompiled.",
+    "Figure 3": "Shared and independent gate sequences from the two-branch study are replayed, with analytical interference observables.",
+    "Figure 4": "Recompiled local and arithmetic loss circuits, raw and reduced penalty circuits and the nine-bit audit. Numerical precision and held-out checks use local patches.",
+    "Table 2": "Seven fits on each of ten partitions, including paired user resampling. Only fusion uses a reversible circuit on full rating data.",
+    "Supplementary Methods 5": "Separate small-graph reversible training and independent rounded rational checks.",
+    "Supplementary Figure 3": "Adaptive and fixed-order classical label policies."
+  },
+  "reference_use": "Archived arrays, digests and numeric targets test the calculations. Test ratings are obtained separately from the data providers."
+}

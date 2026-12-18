@@ -1,0 +1,25 @@
+cff-version: "1.2.0"
+message: "Please cite this version of the software when reusing it."
+type: software
+title: "Programmable Two-Block Quantum Alternating Minimization"
+version: "1.1.0"
+license: "MIT"
+abstract: >
+  Reversible circuit implementations and classical simulations for programmable
+  two-block alternating minimization. The software includes finite-domain training
+  and controls, gate-level resource checks, data preparation, and held-out rating
+  experiments with paired model comparisons.
+keywords:
+  - quantum machine learning
+  - alternating minimization
+  - reversible circuits
+  - reproducibility
+authors:
+  - family-names: "Li"
+    given-names: "Jiaye"
+  - family-names: "Xu"
+    given-names: "Hang"
+  - family-names: "Shi"
+    given-names: "Jinjing"
+  - family-names: "Zhang"
+    given-names: "Shichao"

@@ -1,0 +1,697 @@
+{
+  "by_precision": {
+    "loss": [
+      {
+        "f": 0,
+        "count": 2,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 2,
+        "decisions": 2064,
+        "different_predictions": 197,
+        "different_model_records": 614
+      },
+      {
+        "f": 0,
+        "count": 4,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 4,
+        "decisions": 4128,
+        "different_predictions": 197,
+        "different_model_records": 614
+      },
+      {
+        "f": 0,
+        "count": 8,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 8,
+        "decisions": 8256,
+        "different_predictions": 197,
+        "different_model_records": 614
+      },
+      {
+        "f": 0,
+        "count": 9,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 9,
+        "decisions": 9288,
+        "different_predictions": 197,
+        "different_model_records": 614
+      },
+      {
+        "f": 0,
+        "count": 16,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 16,
+        "decisions": 16512,
+        "different_predictions": 671,
+        "different_model_records": 2160
+      },
+      {
+        "f": 2,
+        "count": 2,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 2,
+        "decisions": 2064,
+        "different_predictions": 0,
+        "different_model_records": 0
+      },
+      {
+        "f": 2,
+        "count": 4,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 4,
+        "decisions": 4128,
+        "different_predictions": 0,
+        "different_model_records": 0
+      },
+      {
+        "f": 2,
+        "count": 8,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 8,
+        "decisions": 8256,
+        "different_predictions": 0,
+        "different_model_records": 0
+      },
+      {
+        "f": 2,
+        "count": 9,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 9,
+        "decisions": 9288,
+        "different_predictions": 0,
+        "different_model_records": 0
+      },
+      {
+        "f": 2,
+        "count": 16,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 16,
+        "decisions": 16512,
+        "different_predictions": 211,
+        "different_model_records": 676
+      },
+      {
+        "f": 6,
+        "count": 2,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 2,
+        "decisions": 2064,
+        "different_predictions": 0,
+        "different_model_records": 0
+      },
+      {
+        "f": 6,
+        "count": 4,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 4,
+        "decisions": 4128,
+        "different_predictions": 0,
+        "different_model_records": 0
+      },
+      {
+        "f": 6,
+        "count": 8,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 8,
+        "decisions": 8256,
+        "different_predictions": 0,
+        "different_model_records": 0
+      },
+      {
+        "f": 6,
+        "count": 9,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 9,
+        "decisions": 9288,
+        "different_predictions": 0,
+        "different_model_records": 0
+      },
+      {
+        "f": 6,
+        "count": 16,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 16,
+        "decisions": 16512,
+        "different_predictions": 0,
+        "different_model_records": 0
+      }
+    ],
+    "penalty": [
+      {
+        "f": 0,
+        "count": 2,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 2,
+        "decisions": 2064,
+        "different_predictions": 180,
+        "different_model_records": 703
+      },
+      {
+        "f": 0,
+        "count": 4,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 4,
+        "decisions": 4128,
+        "different_predictions": 180,
+        "different_model_records": 703
+      },
+      {
+        "f": 0,
+        "count": 8,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 8,
+        "decisions": 8256,
+        "different_predictions": 208,
+        "different_model_records": 1313
+      },
+      {
+        "f": 0,
+        "count": 9,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 9,
+        "decisions": 9288,
+        "different_predictions": 234,
+        "different_model_records": 1751
+      },
+      {
+        "f": 0,
+        "count": 16,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 16,
+        "decisions": 16512,
+        "different_predictions": 672,
+        "different_model_records": 3551
+      },
+      {
+        "f": 2,
+        "count": 2,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 2,
+        "decisions": 2064,
+        "different_predictions": 180,
+        "different_model_records": 703
+      },
+      {
+        "f": 2,
+        "count": 4,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 4,
+        "decisions": 4128,
+        "different_predictions": 180,
+        "different_model_records": 703
+      },
+      {
+        "f": 2,
+        "count": 8,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 8,
+        "decisions": 8256,
+        "different_predictions": 208,
+        "different_model_records": 1108
+      },
+      {
+        "f": 2,
+        "count": 9,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 9,
+        "decisions": 9288,
+        "different_predictions": 234,
+        "different_model_records": 1546
+      },
+      {
+        "f": 2,
+        "count": 16,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 16,
+        "decisions": 16512,
+        "different_predictions": 468,
+        "different_model_records": 2698
+      },
+      {
+        "f": 6,
+        "count": 2,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 2,
+        "decisions": 2064,
+        "different_predictions": 180,
+        "different_model_records": 703
+      },
+      {
+        "f": 6,
+        "count": 4,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 4,
+        "decisions": 4128,
+        "different_predictions": 180,
+        "different_model_records": 703
+      },
+      {
+        "f": 6,
+        "count": 8,
+        "addr": 3,
+        "known_rows": 1032,
+        "active_profiles": 8,
+        "decisions": 8256,
+        "different_predictions": 208,
+        "different_model_records": 1108
+      },
+      {
+        "f": 6,
+        "count": 9,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 9,
+        "decisions": 9288,
+        "different_predictions": 234,
+        "different_model_records": 1546
+      },
+      {
+        "f": 6,
+        "count": 16,
+        "addr": 4,
+        "known_rows": 1032,
+        "active_profiles": 16,
+        "decisions": 16512,
+        "different_predictions": 468,
+        "different_model_records": 2698
+      }
+    ]
+  },
+  "bit_sweep": [
+    {
+      "f": 0,
+      "prediction_errors": 672,
+      "model_errors": 3551
+    },
+    {
+      "f": 1,
+      "prediction_errors": 672,
+      "model_errors": 3323
+    },
+    {
+      "f": 2,
+      "prediction_errors": 468,
+      "model_errors": 2698
+    },
+    {
+      "f": 3,
+      "prediction_errors": 468,
+      "model_errors": 2698
+    },
+    {
+      "f": 4,
+      "prediction_errors": 468,
+      "model_errors": 2698
+    },
+    {
+      "f": 5,
+      "prediction_errors": 468,
+      "model_errors": 2698
+    },
+    {
+      "f": 6,
+      "prediction_errors": 468,
+      "model_errors": 2698
+    },
+    {
+      "f": 7,
+      "prediction_errors": 468,
+      "model_errors": 2698
+    },
+    {
+      "f": 8,
+      "prediction_errors": 468,
+      "model_errors": 2698
+    },
+    {
+      "f": 9,
+      "prediction_errors": 0,
+      "model_errors": 0
+    },
+    {
+      "f": 10,
+      "prediction_errors": 0,
+      "model_errors": 0
+    },
+    {
+      "f": 11,
+      "prediction_errors": 0,
+      "model_errors": 0
+    },
+    {
+      "f": 12,
+      "prediction_errors": 0,
+      "model_errors": 0
+    },
+    {
+      "f": 13,
+      "prediction_errors": 0,
+      "model_errors": 0
+    },
+    {
+      "f": 14,
+      "prediction_errors": 0,
+      "model_errors": 0
+    },
+    {
+      "f": 15,
+      "prediction_errors": 0,
+      "model_errors": 0
+    },
+    {
+      "f": 16,
+      "prediction_errors": 0,
+      "model_errors": 0
+    }
+  ],
+  "heldout": [
+    {
+      "cohort": "synthetic",
+      "f": 0,
+      "K": 2,
+      "n": 64,
+      "fixed_error_sums": [
+        41,
+        67
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 0,
+      "K": 2,
+      "n": 2000,
+      "fixed_error_sums": [
+        2069,
+        3497
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 0,
+      "K": 4,
+      "n": 128,
+      "fixed_error_sums": [
+        89,
+        143
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 0,
+      "K": 4,
+      "n": 4000,
+      "fixed_error_sums": [
+        4083,
+        6651
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 0,
+      "K": 8,
+      "n": 256,
+      "fixed_error_sums": [
+        185,
+        295
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 0,
+      "K": 8,
+      "n": 8000,
+      "fixed_error_sums": [
+        8111,
+        12959
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 0,
+      "K": 9,
+      "n": 288,
+      "fixed_error_sums": [
+        211,
+        339
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 0,
+      "K": 9,
+      "n": 9000,
+      "fixed_error_sums": [
+        9120,
+        14522
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 0,
+      "K": 16,
+      "n": 512,
+      "fixed_error_sums": [
+        371,
+        593
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 0,
+      "K": 16,
+      "n": 16000,
+      "fixed_error_sums": [
+        16219,
+        25991
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 2,
+      "K": 2,
+      "n": 64,
+      "fixed_error_sums": [
+        41,
+        67
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 2,
+      "K": 2,
+      "n": 2000,
+      "fixed_error_sums": [
+        2069,
+        3497
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 2,
+      "K": 4,
+      "n": 128,
+      "fixed_error_sums": [
+        89,
+        143
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 2,
+      "K": 4,
+      "n": 4000,
+      "fixed_error_sums": [
+        4083,
+        6651
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 2,
+      "K": 8,
+      "n": 256,
+      "fixed_error_sums": [
+        185,
+        295
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 2,
+      "K": 8,
+      "n": 8000,
+      "fixed_error_sums": [
+        8123,
+        12997
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 2,
+      "K": 9,
+      "n": 288,
+      "fixed_error_sums": [
+        211,
+        339
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 2,
+      "K": 9,
+      "n": 9000,
+      "fixed_error_sums": [
+        9132,
+        14560
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 2,
+      "K": 16,
+      "n": 512,
+      "fixed_error_sums": [
+        367,
+        587
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 2,
+      "K": 16,
+      "n": 16000,
+      "fixed_error_sums": [
+        16245,
+        26159
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 6,
+      "K": 2,
+      "n": 64,
+      "fixed_error_sums": [
+        41,
+        67
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 6,
+      "K": 2,
+      "n": 2000,
+      "fixed_error_sums": [
+        2069,
+        3497
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 6,
+      "K": 4,
+      "n": 128,
+      "fixed_error_sums": [
+        89,
+        143
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 6,
+      "K": 4,
+      "n": 4000,
+      "fixed_error_sums": [
+        4083,
+        6651
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 6,
+      "K": 8,
+      "n": 256,
+      "fixed_error_sums": [
+        185,
+        295
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 6,
+      "K": 8,
+      "n": 8000,
+      "fixed_error_sums": [
+        8123,
+        12997
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 6,
+      "K": 9,
+      "n": 288,
+      "fixed_error_sums": [
+        211,
+        339
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 6,
+      "K": 9,
+      "n": 9000,
+      "fixed_error_sums": [
+        9132,
+        14560
+      ]
+    },
+    {
+      "cohort": "synthetic",
+      "f": 6,
+      "K": 16,
+      "n": 512,
+      "fixed_error_sums": [
+        367,
+        587
+      ]
+    },
+    {
+      "cohort": "MovieLens u1",
+      "f": 6,
+      "K": 16,
+      "n": 16000,
+      "fixed_error_sums": [
+        16245,
+        26159
+      ]
+    }
+  ]
+}
