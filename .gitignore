@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+reproduced/
+downloads/
+.DS_Store
+02_coherent_prediction_and_ratings/inputs/
+03_label_access_and_precision/inputs1032.json
+03_label_access_and_precision/scoring_inputs.json
+ml-100k.zip
+filmtrust.zip
